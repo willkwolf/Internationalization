@@ -61,6 +61,5 @@ Las pruebas verifican que las traducciones cambien correctamente al seleccionar 
 - Configuración de traducciones para inglés, español y árabe.
 - Implementación de pruebas automatizadas con Playwright.
 - Generación de capturas de pantalla durante las pruebas.
-- Preparación del proyecto para compartir en GitHub, incluyendo .gitignore y README.
 
-Este proyecto sirve como ejemplo práctico para entender cómo implementar internacionalización en aplicaciones React.
+Este proyecto sirve como ejemplo práctico para entender cómo implementar internacionalización usando i18n  con playwright.

@@ -12,9 +12,10 @@ build/
 .parcel-cache/
 .cache/
 
-# Test results and screenshots
+# Test results, screenshots and reports
 test-results/
 screenshots/
+playwright-report/
 
 # Environment variables
 .env
